@@ -1,76 +1,54 @@
 <!--
 자동 생성됨. 직접 편집하지 마세요.
 source: https://seed-design.io/docs/components/top-navigation
-fetched: 2026-05-08T06:33:28.155Z
+fetched: 2026-12-07T07:29:43.023Z
 -->
 
-[Components](/docs/components)Navigation
+Components(function(){let e=(e,t)=>{let n=async()=>{await(await e())()},r=typeof t.value==\`object\`?t.value:void 0,i={timeout:r==null?void 0:r.timeout};\`requestIdleCallback\`in window?window.requestIdleCallback(n,i):setTimeout(n,i.timeout||200)};(self.Astro||(self.Astro={})).idle=e,window.dispatchEvent(new Event(\`astro:idle\`))})();LLMS.txt
 
 # Top Navigation
 
 화면 상단에 위치하여 탐색 인터페이스를 제공하는 네비게이션 컴포넌트입니다.
 
-LLMs.txt
+Figma[React](/react/stackflow/app-screen)[Lynx](/lynx/components/app-bar)iOSAndroid
 
-다른 도구로 열기
+![Top Navigation cover image](/og/components/top-navigation.webp)
 
-Figma
+## [Anatomy](#anatomy)Copy Anchor Link
 
-Done
+![Top Navigation Anatomy - Root 타입](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/0bddd97d-6684-41dc-9857-863ed0ae49b4)
 
-[
-
-React
-
-Done
-
-Stackflow AppBar
-
-](/react/stackflow/app-screen)
-
-iOS
-
-Done
-
-Android
-
-Done
-
-## [Anatomy](#anatomy)
-
-![Top Navigation Anatomy - Root 타입](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/439a3554-7287-4616-becc-087d078bfdeb)
-
-![Top Navigation Anatomy - Standard 타입](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/2ee63a15-313f-45dd-a78b-b66af4aa58a9)
+![Top Navigation Anatomy - Standard 타입](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/53462fcc-4a6f-4a4d-9bff-761250e5e89c)
 
 Top Navigation은 Root 타입과 Standard 타입, 두 가지로 나뉩니다. 각 타입은 별도의 구현체와 Figma 컴포넌트로 제공됩니다.
 
-## [Properties](#properties)
+## [Properties](#properties)Copy Anchor Link
 
-### [Title Type](#title-type)
+### [Title Type](#title-type)Copy Anchor Link
 
-![Top Navigation Title Type - Root 타입의 Title 영역](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/de75e3f1-43ce-4dc3-b8f4-af960b073d61)
+![Top Navigation Title Type - Root 타입의 Title 영역](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/d78e46fe-e14c-4fe7-994b-e74a3bc7438c)
 
-![Top Navigation Title Type - Standard 타입의 Title 영역](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/4f57a142-5d5e-445c-becf-64b824111db6)
+![Top Navigation Title Type - Standard 타입의 Title 영역](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/45b3bf3e-6475-4efa-8773-6e8dec36e998)
 
 Root Top Navigation의 Title 영역에는 Label만 표시하는 Text 타입과, 선택 시 동작이 있는 Button 타입을 선택하여 사용할 수 있습니다.
 
 Standard Top Navigation의 경우 Title 영역을 Slot으로 구성하여 조금 더 다양한 조합으로 사용할 수 있습니다.
 
-### [Left Slot](#left-slot)
+### [Left Slot](#left-slot)Copy Anchor Link
 
-![Top Navigation Left Slot - 뒤로가기와 닫기 버튼](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/f8bc13c4-662e-4dcf-be9d-54804e84aef4)
+![Top Navigation Left Slot - 뒤로가기와 닫기 버튼](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/10c489a3-7908-48a7-9a9f-ecd39556c59b)
 
 Standard 타입 Top Navigation은 2-depth 이상의 화면에서 사용하며, 왼쪽에 네비게이션 액션을 배치할 수 있습니다. 뒤로가기와 닫기 버튼을 배치할 수 있으며, 두 버튼은 서로 다른 동작을 제공합니다. 각 버튼의 차이를 이해하고 정확한 용도에 맞게 사용해야 합니다.
 
 왼쪽에 추가 액션이 필요한 경우 숨겨진 Icon Button을 사용할 수 있습니다. 꼭 필요한 상황에서만 제한적으로 사용하는 것을 권장합니다. 이 옵션은 Figma에서만 제공합니다.
 
-### [Right Slot](#right-slot)
+### [Right Slot](#right-slot)Copy Anchor Link
 
-![Top Navigation Right Slot - Root 타입](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/cc55e541-efdf-46e6-bc49-e50997160881)
+![Top Navigation Right Slot - Root 타입](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/b2716bcf-7c9a-4c74-aece-feb4bf7cba53)
 
-![Top Navigation Right Slot - Standard 타입](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/01b3fabd-9427-4ef6-a846-19e215b2436e)
+![Top Navigation Right Slot - Standard 타입](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/f41b6656-dc16-4f85-bfc6-c17179d86d7e)
 
-![타이틀 영역과 우측 Action 영역이 겹치는 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/6f04a4fb-6c73-43b3-8797-f7cb3f8eca08)
+![타이틀 영역과 우측 Action 영역이 겹치는 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/16f164dc-2067-4a22-990b-b16653ff9c1e)
 
 Don’t
 
@@ -78,31 +56,31 @@ Don’t
 
 Top Navigation 우측은 Slot으로 구성되어 Icon Button 또는 Text Button을 배치할 수 있습니다. Icon Button은 최대 3개까지 추가 가능하며, 타이틀 영역과 겹치지 않도록 개수를 조정하여 사용하는 것을 권장합니다.
 
-### [Notification Badge](#notification-badge)
+### [Notification Badge](#notification-badge)Copy Anchor Link
 
-![Top Navigation Notification Badge - Icon Button에 Notification Badge 표시 예시 (Root 타입)](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/4d9c0c35-08bf-4b28-b3ba-a7d3671b3774)
+![Top Navigation Notification Badge - Icon Button에 Notification Badge 표시 예시 (Root 타입)](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/cc002161-14e2-4cfb-ba25-2aab81dbf2c8)
 
-![Top Navigation Notification Badge - Icon Button에 Notification Badge 표시 예시 (Standard 타입)](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/2d3095a4-2cf7-4360-bf75-11e2df1a476d)
+![Top Navigation Notification Badge - Icon Button에 Notification Badge 표시 예시 (Standard 타입)](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/42998b48-f5e4-40ac-b90a-7a004621368e)
 
-Icon Button에 [Notification Badge](/docs/components/notification-badge)를 표시할 수 있습니다. Small과 Large 사이즈 모두 사용 가능하며, Large 사이즈는 숫자 정보가 필요한 경우에 사용합니다.
+Icon Button에 [Notification Badge](/components/notification-badge)를 표시할 수 있습니다. Small과 Large 사이즈 모두 사용 가능하며, Large 사이즈는 숫자 정보가 필요한 경우에 사용합니다.
 
-## [Guidelines](#guidelines)
+## [Guidelines](#guidelines)Copy Anchor Link
 
-### [Root Top Navigation과 Standard Top Navigation의 차이](#root-top-navigation과-standard-top-navigation의-차이)
+### [Root Top Navigation과 Standard Top Navigation의 차이](#root-top-navigation과-standard-top-navigation의-차이)Copy Anchor Link
 
-![Root Top Navigation과 Standard Top Navigation 비교](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/f5e0a7ff-c356-4fcf-88db-71bbeaba6ed7)
+![Root Top Navigation과 Standard Top Navigation 비교](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/7a160d72-de4e-4292-b7de-561e513f55fa)
 
 Top Navigation은 Root 타입과 Standard 타입, 두 가지로 나뉩니다. 각 타입은 별도의 구현체와 Figma 컴포넌트로 제공됩니다.
 
-#### [Root Top Navigation](#root-top-navigation)
+#### [Root Top Navigation](#root-top-navigation)Copy Anchor Link
 
 앱의 최상위 루트 탭에서 사용되며, 핵심 액션 진입을 제공합니다.
 
-#### [Standard Top Navigation](#standard-top-navigation)
+#### [Standard Top Navigation](#standard-top-navigation)Copy Anchor Link
 
 2-depth 이상의 화면에서 사용됩니다. 뒤로가기 또는 닫기, 타이틀, 보조 액션을 통해 현재 위치와 주요 인터랙션을 안내합니다.
 
-### [뒤로가기(Back)와 닫기(Close) 동작](#뒤로가기back와-닫기close-동작)
+### [뒤로가기(Back)와 닫기(Close) 동작](#뒤로가기back와-닫기close-동작)Copy Anchor Link
 
 뒤로가기(Back)와 닫기(Close)는 비슷해 보이지만 서로 다른 동작을 제공합니다. 사용자의 흐름에 큰 영향을 주므로 각 동작을 정확히 이해하고 사용하는 것이 중요합니다.
 
@@ -142,25 +120,25 @@ X (Close)
 
 현재 상태/입력 값이 폐기될 수 있음
 
-#### [뒤로가기 (Back)](#뒤로가기-back)
+#### [뒤로가기 (Back)](#뒤로가기-back)Copy Anchor Link
 
-![뒤로가기 동작 예시: 2 Depth 게시글 상세 화면에서 Back Button 클릭 → 이전 피드 또는 추천 영역으로 이동](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/796387b2-e679-4bdc-b852-56ca79e13b6f)
+![뒤로가기 동작 예시: 2 Depth 게시글 상세 화면에서 Back Button 클릭 → 이전 피드 또는 추천 영역으로 이동](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/9ef5dbe7-168b-4cfc-8d2a-5864dff24c7a)
 
 네비게이션 스택을 기반으로 현재 화면을 이전 화면으로 되돌립니다. 히스토리 기반(History Back)과 계층 기반(Hierarchy Back)으로 구분되며, 화면의 목적과 진입 경로에 따라 선택해서 사용합니다.
 
 -   계층적인 화면 구조에서 단계별 이동이 필요한 경우
 -   사용자의 입력 내용을 유지해야 하는 경우
 
-#### [닫기 (Close)](#닫기-close)
+#### [닫기 (Close)](#닫기-close)Copy Anchor Link
 
-![닫기 동작 예시: 글쓰기 화면에서 Close Button 클릭 → 최초 진입점으로 이동](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/2f12b5b9-8e95-42fc-9f84-cba50f5ac1d9)
+![닫기 동작 예시: 글쓰기 화면에서 Close Button 클릭 → 최초 진입점으로 이동](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/2f722b89-f76f-45f2-943a-43687d7bb9ed)
 
-현재 화면을 종료하고 상위 레이어로 복귀합니다. 페이지 히스토리를 거슬러 올라가는 것이 아니라, 열려있는 모달, [Bottom Sheet](/docs/components/bottom-sheet), 전체 화면 등을 닫는 동작입니다.
+현재 화면을 종료하고 상위 레이어로 복귀합니다. 페이지 히스토리를 거슬러 올라가는 것이 아니라, 열려있는 모달, [Bottom Sheet](/components/bottom-sheet), 전체 화면 등을 닫는 동작입니다.
 
--   모달/풀스크린 모달/[Bottom Sheet](/docs/components/bottom-sheet)처럼 레이어를 닫는 경우
+-   모달/풀스크린 모달/[Bottom Sheet](/components/bottom-sheet)처럼 레이어를 닫는 경우
 -   상태를 초기화하거나, 플로우를 종료하거나, 작업을 중단하는 경우
 
-### [뒤로가기(Back)의 두 가지 동작: History Back vs. Hierarchy Back](#뒤로가기back의-두-가지-동작-history-back-vs-hierarchy-back)
+### [뒤로가기(Back)의 두 가지 동작: History Back vs. Hierarchy Back](#뒤로가기back의-두-가지-동작-history-back-vs-hierarchy-back)Copy Anchor Link
 
 뒤로가기 버튼은 일반적으로 '이전 화면으로 돌아가는 행동'으로 생각할 수 있지만, 실제로는 History Back(히스토리 기반)과 Hierarchy Back(계층 기반)으로 구분됩니다. 사용자가 예상치 못한 이동을 경험하지 않도록 일관된 정책을 적용하는 것이 중요합니다.
 
@@ -194,89 +172,67 @@ Hierarchy Back
 
 설정, 프로필, 고정 구조 메뉴
 
-#### [History Back (히스토리 기반 뒤로가기)](#history-back-히스토리-기반-뒤로가기)
+#### [History Back (히스토리 기반 뒤로가기)](#history-back-히스토리-기반-뒤로가기)Copy Anchor Link
 
-![히스토리 기반 뒤로가기 예시: 게시글 상세 화면에서 Back Button 클릭 → 이전 게시글 상세 추천 목록으로 이동](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/62e661e2-625d-4742-85b9-938b8d6bebc7)
+![히스토리 기반 뒤로가기 예시: 게시글 상세 화면에서 Back Button 클릭 → 이전 게시글 상세 추천 목록으로 이동](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/aa83a425-87e6-4b35-8089-24ccf34baf57)
 
 사용자가 실제로 거쳐온 페이지 순서대로 돌아가는 뒤로가기 방식입니다. 방문 기록을 기반으로 동작합니다.
 
 -   검색, 추천 지면 등 연속적인 탐색 흐름이 있는 경우
 -   외부에서 딥링크로 상세 화면에 바로 진입한 경우, Back하면 외부 브라우저로 돌아갈 수 있음
 
-#### [Hierarchy Back (계층 기반 뒤로가기)](#hierarchy-back-계층-기반-뒤로가기)
+#### [Hierarchy Back (계층 기반 뒤로가기)](#hierarchy-back-계층-기반-뒤로가기)Copy Anchor Link
 
-![계층 기반 뒤로가기 예시: 알림 수신 설정 화면에서 Back Button 클릭 → 상위 설정 화면으로 이동](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/ca61a785-1182-48a2-b659-fb447bffe4bf)
+![계층 기반 뒤로가기 예시: 알림 수신 설정 화면에서 Back Button 클릭 → 상위 설정 화면으로 이동](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/c2080a6a-f9c6-4952-b720-f1b1d8bfccab)
 
 앱의 정보구조(IA)에 따라 상위 레벨 화면으로 이동하는 뒤로가기 방식입니다. 앱 구조를 기반으로 동작합니다.
 
 -   설정 화면처럼 고정된 구조를 따라 이동해야 하는 경우
 -   외부에서 딥링크로 상세 화면에 바로 진입한 경우, 상위 화면으로 이동하도록 정의할 수 있음
 
-### [타이틀 작성하기](#타이틀-작성하기)
+### [타이틀 작성하기](#타이틀-작성하기)Copy Anchor Link
 
-![Top Navigation Root 타입에서 Icon Button을 2개와 3개 사용한 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/62e8878c-33e0-41cf-8861-e12cbff80975)
+![Top Navigation Root 타입에서 Icon Button을 2개와 3개 사용한 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/cbb3c9ab-e3b1-4b47-83be-3bb96fe13692)
 
-![Top Navigation Root 타입 - KR & Global](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/48f5002d-2bd7-4f8f-95f3-3b284da35aaf)
+![Top Navigation Root 타입 - KR & Global](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/57554cc3-a97c-4908-9e6e-91e14e069a17)
 
-![Top Navigation Standard 타입에서 Icon Button을 2개와 3개 사용한 예시 (iOS)](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/ecb836dc-8a47-40ed-9e86-c4ee0251d906)
+![Top Navigation Standard 타입에서 Icon Button을 2개와 3개 사용한 예시 (iOS)](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/7a5fec7f-95de-4a60-9d9d-ed9d45aedd9a)
 
-![Top Navigation Standard 타입에서 Icon Button을 2개와 3개 사용한 예시 (Android)](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/6893c56f-8779-44f9-ad7b-da604facd3fc)
+![Top Navigation Standard 타입에서 Icon Button을 2개와 3개 사용한 예시 (Android)](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/b93c14a2-e4ab-45e1-bedd-8fb7428b5480)
 
-![Top Navigation Standard 타입에서 Title 말줄임이 발생하는 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/e2b27d6d-c19d-42c5-8b95-6c3911a54faf)
+![Top Navigation Standard 타입에서 Title 말줄임이 발생하는 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/37f58a2b-22e9-4593-852d-ad79e2070551)
 
 타이틀은 한 줄로 표시되도록 간결하게 작성합니다. 액션 개수에 따라 타이틀 길이가 자동 조정되며, 길어지면 말줄임으로 표시됩니다. 글로벌 앱에서는 말줄임 대신 그라디언트로 표시됩니다.
 
 **Figma에서는 타이틀 말줄임 처리가 되어 있지 않습니다. 구현체에서 확인해주세요.**
 
-### [우측 액션 영역 사용하기](#우측-액션-영역-사용하기)
+### [우측 액션 영역 사용하기](#우측-액션-영역-사용하기)Copy Anchor Link
 
-![우측 액션 영역에 Icon Button과 Text Button을 사용하는 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/b9e794e0-22c4-4871-b6cc-1fe5a10351a6)
+![우측 액션 영역에 Icon Button과 Text Button을 사용하는 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/7fc3e9e5-258b-467c-aee6-a256d2818f10)
 
 Top Navigation 우측에는 화면에서 접근 가능한 보조 액션을 표시할 수 있습니다. 아이콘 버튼은 최대 2개까지 표시하는 것을 권장합니다. 필요시 3개까지 표시할 수 있으나, 타이틀 텍스트가 충분히 표시되지 않을 수 있으니 주의하세요. 텍스트 버튼은 1개만 표시할 수 있습니다.
 
-![우측 액션 영역에 Menu Sheet를 호출하는 더보기 버튼을 추가한 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/7b3080f5-9b0f-4428-a7df-218fe15ab391)
+![우측 액션 영역에 Menu Sheet를 호출하는 더보기 버튼을 추가한 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/bb5fcdfc-4090-48e4-94e9-31aca10c80e9)
 
 Do
 
 보조 액션이 많은 경우 중요한 액션만 노출하고 나머지는 숨기는 것이 좋습니다.
 
-액션이 3개를 초과하는 경우, 더보기 버튼과 [Menu Sheet](/docs/components/menu-sheet)를 조합하여 중요한 액션만 노출하고 나머지는 숨기는 것을 권장합니다.
+액션이 3개를 초과하는 경우, 더보기 버튼과 [Menu Sheet](/components/menu-sheet)를 조합하여 중요한 액션만 노출하고 나머지는 숨기는 것을 권장합니다.
 
-### [스크롤 시 동작](#스크롤-시-동작)
+### [스크롤 시 동작](#스크롤-시-동작)Copy Anchor Link
 
-![스크롤 시 Top Navigation 고정 예시 (기본 스크롤 동작)](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/8ae09029-5534-4cfc-b123-e767274789e6)
+![스크롤 시 Top Navigation 고정 예시 (기본 스크롤 동작)](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/8c4aa53e-4348-4914-94cc-3dee1b18fec2)
 
 Top Navigation은 스크롤 시 항상 상단에 고정되는 동작을 기본으로 가집니다. 고정된 영역과 스크롤되는 영역을 구분하기 위해 별도의 시각적인 장치를 표시하지 않습니다.
 
-![스크롤 시 Top Navigation 배경 색상이 채워지는 예시 (배경이 투명한 Top Navigation의 스크롤 동작)](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/94dafe18-26b8-4735-bbac-2619cd9b89e9)
+![스크롤 시 Top Navigation 배경 색상이 채워지는 예시 (배경이 투명한 Top Navigation의 스크롤 동작)](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/7ec13fc3-dbf2-43a0-8fb1-82402174d7c7)
 
 배경이 투명한 Top Navigation을 사용하는 경우 스크롤할 때 배경색이 채워지는 동작을 가집니다.
 
-## [Specification](#specification)
+## [Specification](#specification)Copy Anchor Link
 
-### theme=ios
-
-상태
-
-슬롯
-
-속성
-
-값
-
-enabled
-
-root
-
-height
-
-44px
-
-paddingX
-
-[$dimension.x4](/docs/foundation/design-token/%24dimension.x4)
-
-### theme=android
+### base
 
 상태
 
@@ -296,7 +252,43 @@ height
 
 paddingX
 
-[$dimension.x4](/docs/foundation/design-token/%24dimension.x4)
+[$dimension.x1\_5](/foundations/design-token/reference/%24dimension.x1_5)
+
+6px
+
+### theme=ios
+
+상태
+
+슬롯
+
+속성
+
+값
+
+enabled
+
+root
+
+titleMinGap
+
+main과 left/right 영역 간 최소 간격입니다.
+
+[$dimension.x2](/foundations/design-token/reference/%24dimension.x2)
+
+8px
+
+### theme=android
+
+상태
+
+슬롯
+
+속성
+
+값
+
+enabled
 
 main
 
@@ -304,7 +296,9 @@ title과 subtitle을 포함하는 영역입니다.
 
 paddingLeft
 
-16px
+[$dimension.x1\_5](/foundations/design-token/reference/%24dimension.x1_5)
+
+6px
 
 ### tone=layer
 
@@ -324,25 +318,37 @@ root
 
 color
 
-[$color.bg.layer-default](/docs/foundation/design-token/%24color.bg.layer-default)
+[$color.bg.layer-default](/foundations/design-token/reference/%24color.bg.layer-default)
 
 basement 바로 위에 놓이는 기본 표면입니다. 대부분의 스크린 콘텐츠(List, TextField 등)가 이 레이어 위에서 표현됩니다.
+
+[$color.palette.gray-00](/foundations/design-token/reference/%24color.palette.gray-00)
+
+#ffffff
 
 title
 
 color
 
-[$color.fg.neutral](/docs/foundation/design-token/%24color.fg.neutral)
+[$color.fg.neutral](/foundations/design-token/reference/%24color.fg.neutral)
 
 일반적인 콘텐츠에 사용되는 기본 색상입니다.
+
+[$color.palette.gray-1000](/foundations/design-token/reference/%24color.palette.gray-1000)
+
+#1a1c20
 
 subtitle
 
 color
 
-[$color.fg.neutral-muted](/docs/foundation/design-token/%24color.fg.neutral-muted)
+[$color.fg.neutral-muted](/foundations/design-token/reference/%24color.fg.neutral-muted)
 
 일반적인 콘텐츠에 사용되는 기본 색상입니다. (muted)
+
+[$color.palette.gray-800](/foundations/design-token/reference/%24color.palette.gray-800)
+
+#555d6d
 
 ### tone=transparent
 
@@ -360,13 +366,17 @@ title
 
 color
 
-[$color.palette.static-white](/docs/foundation/design-token/%24color.palette.static-white)
+[$color.palette.static-white](/foundations/design-token/reference/%24color.palette.static-white)
+
+#ffffff
 
 subtitle
 
 color
 
-[$color.palette.static-white](/docs/foundation/design-token/%24color.palette.static-white)
+[$color.palette.static-white](/foundations/design-token/reference/%24color.palette.static-white)
+
+#ffffff
 
 ### tone=transparent, gradient=false
 
@@ -410,41 +420,9 @@ bleedBottom
 
 gradient가 표시될 때 하단 아래로 gradient가 확장되는 길이입니다.
 
-[$dimension.x5](/docs/foundation/design-token/%24dimension.x5)
+[$dimension.x5](/foundations/design-token/reference/%24dimension.x5)
 
-### divider=true
-
-상태
-
-슬롯
-
-속성
-
-값
-
-enabled
-
-root
-
-strokeColor
-
-[$color.stroke.neutral-subtle](/docs/foundation/design-token/%24color.stroke.neutral-subtle)
-
-일반적인 콘텐츠에 사용되는 기본 색상입니다. (subtle)
-
-strokeWidth
-
-1px
-
-### divider=false
-
-상태
-
-슬롯
-
-속성
-
-값
+20px
 
 ### titleLayout=titleOnly
 
@@ -462,15 +440,21 @@ title
 
 fontSize
 
-[$font-size.t6](/docs/foundation/design-token/%24font-size.t6)
+[$font-size.t6](/foundations/design-token/reference/%24font-size.t6)
+
+1.125rem (18px)
 
 fontWeight
 
-[$font-weight.bold](/docs/foundation/design-token/%24font-weight.bold)
+[$font-weight.bold](/foundations/design-token/reference/%24font-weight.bold)
+
+700
 
 lineHeight
 
-[$line-height.t6](/docs/foundation/design-token/%24line-height.t6)
+[$line-height.t6](/foundations/design-token/reference/%24line-height.t6)
+
+1.5rem (24px)
 
 maxFontSizeScale
 
@@ -504,15 +488,21 @@ title
 
 fontSize
 
-[$font-size.t5](/docs/foundation/design-token/%24font-size.t5)
+[$font-size.t5](/foundations/design-token/reference/%24font-size.t5)
+
+1rem (16px)
 
 fontWeight
 
-[$font-weight.bold](/docs/foundation/design-token/%24font-weight.bold)
+[$font-weight.bold](/foundations/design-token/reference/%24font-weight.bold)
+
+700
 
 lineHeight
 
-[$line-height.t5](/docs/foundation/design-token/%24line-height.t5)
+[$line-height.t5](/foundations/design-token/reference/%24line-height.t5)
+
+1.375rem (22px)
 
 maxFontSizeScale
 
@@ -534,15 +524,21 @@ subtitle
 
 fontSize
 
-[$font-size.t2](/docs/foundation/design-token/%24font-size.t2)
+[$font-size.t2](/foundations/design-token/reference/%24font-size.t2)
+
+0.75rem (12px)
 
 fontWeight
 
-[$font-weight.regular](/docs/foundation/design-token/%24font-weight.regular)
+[$font-weight.regular](/foundations/design-token/reference/%24font-weight.regular)
+
+400
 
 lineHeight
 
-[$line-height.t2](/docs/foundation/design-token/%24line-height.t2)
+[$line-height.t2](/foundations/design-token/reference/%24line-height.t2)
+
+1rem (16px)
 
 maxFontSizeScale
 
@@ -560,18 +556,6 @@ minLineHeightScale
 
 1
 
-Last updated on
+Last updated on 2026. 8. 17.
 
-[
-
-Tabs
-
-한 화면 내에서 콘텐츠를 탭 단위로 구분하여 전환할 수 있는 컴포넌트입니다.
-
-](/docs/components/tabs)[
-
-Action ChipDeprecated
-
-Next Page
-
-](/docs/components/action-chip)
+[이전 문서Time Picker](/components/time-picker)[다음 문서Wheel Picker](/components/wheel-picker)

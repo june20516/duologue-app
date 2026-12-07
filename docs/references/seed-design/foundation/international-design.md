@@ -1,32 +1,30 @@
 <!--
 자동 생성됨. 직접 편집하지 마세요.
 source: https://seed-design.io/docs/foundation/international-design
-fetched: 2026-05-08T06:33:24.676Z
+fetched: 2026-12-07T07:29:37.578Z
 -->
 
-Foundation
+Foundations(function(){let e=(e,t)=>{let n=async()=>{await(await e())()},r=typeof t.value==\`object\`?t.value:void 0,i={timeout:r==null?void 0:r.timeout};\`requestIdleCallback\`in window?window.requestIdleCallback(n,i):setTimeout(n,i.timeout||200)};(self.Astro||(self.Astro={})).idle=e,window.dispatchEvent(new Event(\`astro:idle\`))})();LLMS.txt
 
 # International Design
 
-SEED 디자인은 전 세계에서 똑같이 유용하고 가치있는 경험을 제공할 수 있도록 돕습니다.
+SEED는 전 세계에서 똑같이 유용하고 가치있는 경험을 제공할 수 있도록 돕습니다.
 
-LLMs.txt
+![International Design cover image](/og/foundations/international-design.webp)
 
-다른 도구로 열기
+## [Overview](#overview)Copy Anchor Link
 
-## [Overview](#overview)
+국제화는 단순한 언어 번역을 넘어서는 작업입니다. 어떤 언어로 번역하더라도 톤, 용어, 표현이 일관되게 전달되어 브랜드 아이덴티티와 사용자 경험이 유지되어야 합니다. 나아가 각 지역의 문화와 언어에 자연스럽게 녹아들어, 사용자가 서비스를 신뢰하고 적극적으로 활용할 수 있어야 합니다. 이 가이드는 다양한 언어와 문화에 대응하는 디자인 지침을 제공합니다.
 
-국제화는 단순한 언어 번역을 넘어서는 복잡한 작업입니다. 어느 언어로 번역하더라도 톤, 용어, 표현이 일관되게 전달되어 브랜드 아이덴티티와 사용자 경험이 보존되어야 합니다. 또한, 각 지역 문화와 언어에 맞게 다가가, 사용자가 신뢰하고 적극적으로 활용할 수 있어야 합니다. 이 가이드는 다양한 언어와 문화에 대응하는 디자인을 위한 지침을 제공합니다.
+## [Managing Locale Elements](#managing-locale-elements)Copy Anchor Link
 
-## [Managing Locale Elements (로케일 요소 관리)](#managing-locale-elements-로케일-요소-관리)
+국제화의 핵심은 다양한 문화와 언어에 맞춰 UI 요소가 유연하게 변화하도록 설계하는 것입니다. 아래 항목을 통해 각 로케일에서 고려해야 할 사항을 정리합니다.
 
-국제화의 핵심은 다양한 문화와 언어에 맞춰 UI 요소가 유연하게 변화할 수 있도록 설계하는 것입니다. 아래 항목들을 통해 각 로케일별로 고려해야 할 사항을 정리합니다.
+### [Time and Date Formats](#time-and-date-formats)Copy Anchor Link
 
-### [Time and Date Formats (시간 및 날짜 형식)](#time-and-date-formats-시간-및-날짜-형식)
+시간과 날짜는 로케일마다 표기 형식이 크게 다릅니다. 각 지역의 관습에 맞는 형식을 사용해 사용자가 정보를 자연스럽게 받아들일 수 있도록 합니다.
 
-영어는 일반적으로 지역명이 한국어보다 길어 공간 제약이 생길 수 있습니다. 따라서, 시간을 한국어보다 짧게 표시합니다.
-
-#### [상대적 시간 표기](#상대적-시간-표기)
+#### [상대적 시간 표기](#상대적-시간-표기)Copy Anchor Link
 
 사용자에게 경과 시간을 명확하게 전달하기 위해 각 로케일에 맞는 표기 방식을 사용합니다.
 
@@ -72,7 +70,7 @@ Just now
 
 1 分前
 
-m으로 작성 시 mile과 헷갈릴 수 있기 때문에, min을 사용
+'분' 단위임을 명확히 나타내기 위해 'min'으로 표기합니다
 
 분, 복수
 
@@ -162,7 +160,7 @@ m으로 작성 시 mile과 헷갈릴 수 있기 때문에, min을 사용
 
 2 年前
 
-#### [날짜 표기](#날짜-표기)
+#### [날짜 표기](#날짜-표기)Copy Anchor Link
 
 ICU Locale ID
 
@@ -170,11 +168,15 @@ Standard Date
 
 Compact Date
 
+점(.) 축약
+
 ko\_KR
 
 2015년 7월 16일
 
 7월 16일
+
+2015\. 7. 16.
 
 en\_GB
 
@@ -182,11 +184,15 @@ en\_GB
 
 16 Jul
 
+—
+
 en\_CA
 
 Jul 16, 2015
 
 Jul 16
+
+—
 
 en\_US
 
@@ -194,11 +200,17 @@ Jul 16, 2015
 
 Jul 16
 
+—
+
 ja\_JP
 
 2015 年 7 月 16 日
 
 7 月 16 日
+
+—
+
+한국어(ko\_KR)에서 날짜를 점(.)으로 축약할 때 각 점은 \[연\]·\[월\]·\[일\]을 대신하므로, 마지막 \[일\] 뒤에도 점을 반드시 찍습니다. 축약형은 `7. 16.`처럼 표기합니다. `점(.) 축약`은 ko\_KR 날짜의 표기 변형일 뿐, 전달 가능한 로케일 ID가 아닙니다. (예: 2026년 3월 31일 → 2026. 3. 31.)
 
 [ICU Date Format](https://unicode-org.github.io/icu/userguide/format_parse/datetime/)
 
@@ -238,7 +250,7 @@ yyyy 年 M 月 d 日
 
 M 月 d 日
 
-#### [요일 및 시간 포함 날짜 표기](#요일-및-시간-포함-날짜-표기)
+#### [요일 및 시간 포함 날짜 표기](#요일-및-시간-포함-날짜-표기)Copy Anchor Link
 
 ICU Locale ID
 
@@ -314,11 +326,11 @@ M 月 d 日(E) HH:mm
 
 M 月 d 日(E)
 
-### [Counter and Number Formats (숫자 및 단위 표기 형식)](#counter-and-number-formats-숫자-및-단위-표기-형식)
+### [Counter and Number Formats](#counter-and-number-formats)Copy Anchor Link
 
-#### [숫자와 단위의 순서](#숫자와-단위의-순서)
+#### [숫자와 단위의 순서](#숫자와-단위의-순서)Copy Anchor Link
 
-특정 데이터 또는 이벤트의 개수를 나타내는 단위(예: 조회수, 좋아요 등)는 언어별로 숫자와 단위의 위치가 다를 수 있습니다. 이에 따라, 통일성 있는 표기를 유지하기 위해 아래 예시를 참고합니다.
+조회수, 좋아요처럼 개수를 나타내는 단위는 언어별로 숫자와 단위의 순서가 다릅니다. 일관된 표기를 유지하기 위해 아래 예시를 참고하세요.
 
 ICU Locale ID
 
@@ -376,15 +388,13 @@ ja\_JP
 
 レビュー 3 件
 
-#### [큰 수 표기 방식](#큰-수-표기-방식)
+#### [큰 수 표기 방식](#큰-수-표기-방식)Copy Anchor Link
 
-숫자 표기는 언어별로 사용 방식과 단위에 차이가 있습니다. 따라서, 숫자를 한국어에서 다른 언어로 또는 그 반대로 변환할 때는 이러한 차이를 고려해야 합니다.
+숫자 표기 방식과 단위는 언어마다 다릅니다. 한국어와 다른 언어 사이에서 숫자를 변환할 때는 이러한 차이를 고려해야 합니다.
 
 -   한국어에서는 만(10,000) 단위로 숫자를 세는 반면, 영어에서는 천(1,000) 단위로 숫자를 셉니다.
 -   예를 들어, 100,000은 한국어로 "십만"이지만 영어로는 "one hundred thousand"입니다.
 -   한국어에는 억(100,000,000) 단위가 있지만, 영어에서는 이에 해당하는 별도의 단위가 없고 100 million으로 표현합니다.
-
-Number, ko\_KR, en\_CA, en\_GB, en\_US, ja\_JP, 비고, 123, 123, 123, 123, 1,230, 1.23천, 1.23K, 1,230, 일본어에서 '千' 단위를 소수점과 함께 사용하지 않습니다., 12,300, 1.23만, 12.3K, 1.23 万, 123,000, 12.3만, 123K, 12.3 万, 1,230,000, 123만, 1.23M, 123 万, 12,300,000, 1,230만, 12.3M, 1,230 万, 123,000,000, 1.23억, 123M, 1.23 億
 
 Number
 
@@ -486,9 +496,9 @@ ja\_JP
 
 123 億
 
-### [Other Important Formats (기타 중요한 형식)](#other-important-formats-기타-중요한-형식)
+### [Other Important Formats](#other-important-formats)Copy Anchor Link
 
-#### [거리, 통화, 전화번호 및 강조 표기](#거리-통화-전화번호-및-강조-표기)
+#### [거리, 통화, 전화번호 및 강조 표기](#거리-통화-전화번호-및-강조-표기)Copy Anchor Link
 
 ICU Locale ID
 
@@ -550,11 +560,11 @@ km
 
 「abc」
 
-#### [구간 표기](#구간-표기)
+#### [구간 표기](#구간-표기)Copy Anchor Link
 
 한국어에서는 구간 표기에 물결표(~)를 사용하지만, 영미권에서는 En Dash (-)를 주로 사용합니다. 당근 서비스에서는 지역 및 언어에 관계없이 Hyphen(-)으로 통일하여 사용합니다.
 
-#### [괄호의 사용](#괄호의-사용)
+#### [괄호의 사용](#괄호의-사용)Copy Anchor Link
 
 언어마다 괄호 사용법에 차이가 있으므로 아래 예시를 참고합니다.
 
@@ -582,13 +592,13 @@ Japanese
 
 ( ) : 한국어에서 사용되는 방식과 동일하게 활용합니다. 「 」 : ( )와 같은 용도로 사용하지 않습니다. 특정 단어를 강조하거나, 인용문을 표시할 때 사용합니다.
 
-## [Considerations (고려 사항)](#considerations-고려-사항)
+## [Considerations](#considerations)Copy Anchor Link
 
-### [번역 후 텍스트 길이 변화](#번역-후-텍스트-길이-변화)
+### [번역 후 텍스트 길이 변화](#번역-후-텍스트-길이-변화)Copy Anchor Link
 
-#### [텍스트 확장 대비](#텍스트-확장-대비)
+#### [텍스트 확장 대비](#텍스트-확장-대비)Copy Anchor Link
 
-한국어에서 다른 언어로 번역 시 단어 길이와 문자 수가 달라져 버튼, 레이블 등 고정폭 UI 요소에 영향을 줄 수 있으므로 충분한 여유 공간을 확보해야 합니다.
+한국어를 다른 언어로 번역하면 단어 길이와 글자 수가 달라져 버튼, 레이블처럼 폭이 고정된 UI 요소가 영향을 받습니다. 따라서 충분한 여유 공간을 미리 확보해야 합니다.
 
 언어
 
@@ -626,7 +636,7 @@ Sauvegarder
 
 11자
 
-#### [예상 확장 비율](#예상-확장-비율)
+#### [예상 확장 비율](#예상-확장-비율)Copy Anchor Link
 
 아래 표를 참고하여 한국어 원문이 다른 언어로 번역될 때 예상되는 확장 비율을 확인하세요.
 
@@ -660,19 +670,19 @@ Sauvegarder
 
 [W3의 국제화 관련 글](https://www.w3.org/International/articles/article-text-size.en)에 자세한 내용이 있습니다.
 
-### [디자인 레이아웃 적용](#디자인-레이아웃-적용)
+### [디자인 레이아웃 적용](#디자인-레이아웃-적용)Copy Anchor Link
 
 -   버튼, 레이블 등 핵심 UI 요소에 긴 번역문이 삽입될 수 있으므로, 디자인 시 충분한 공간 확보 및 텍스트 줄 바꿈(wrap) 처리에 유의해야 합니다.
 -   Figma에서 pseudoloc 플러그인을 활용해 다양한 언어에서의 텍스트 길이 변화를 사전에 테스트할 수 있습니다.
 -   동네명이나 카테고리 명칭 등 경우에 따라 긴 텍스트가 들어갈 수 있으므로, 해당 영역의 레이아웃 반응성을 반드시 점검하세요.
 
-## [추가 참고 자료 및 테스트 데이터](#추가-참고-자료-및-테스트-데이터)
+## [추가 참고 자료 및 테스트 데이터](#추가-참고-자료-및-테스트-데이터)Copy Anchor Link
 
-### [동네명 예시](#동네명-예시)
+### [동네명 예시](#동네명-예시)Copy Anchor Link
 
 영미권의 동네명은 한국어보다 긴 경우가 많으므로, 해당 영역의 디자인 여유 공간을 꼭 확인하세요.
 
-#### [Canada](#canada)
+#### [Canada](#canada)Copy Anchor Link
 
 일반적 예시
 
@@ -690,7 +700,7 @@ Waterfront Communities
 
 \-
 
-#### [United States](#united-states)
+#### [United States](#united-states)Copy Anchor Link
 
 일반적 예시
 
@@ -704,7 +714,7 @@ Upper West Side
 
 Prince of Wales-Hyder Census Area
 
-#### [United Kingdom](#united-kingdom)
+#### [United Kingdom](#united-kingdom)Copy Anchor Link
 
 일반적 예시
 
@@ -722,7 +732,7 @@ Sutton
 
 \-
 
-#### [Japan](#japan)
+#### [Japan](#japan)Copy Anchor Link
 
 일반적 예시
 
@@ -740,18 +750,6 @@ Sutton
 
 \-
 
-Last updated on
+Last updated on 2026. 7. 30.
 
-[
-
-Inclusive Design
-
-SEED 디자인은 모든 사용자가 제품을 쉽게 접근하고 사용할 수 있도록 돕습니다.
-
-](/docs/foundation/inclusive-design)[
-
-Logo
-
-당근 로고는 당근의 브랜드 가치를 표현하는 디자인 요소입니다.
-
-](/docs/foundation/logo)
+[이전 문서Inclusive Design](/foundations/inclusive-design)[다음 문서Layout](/foundations/layout)

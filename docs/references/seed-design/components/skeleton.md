@@ -1,58 +1,38 @@
 <!--
 자동 생성됨. 직접 편집하지 마세요.
 source: https://seed-design.io/docs/components/skeleton
-fetched: 2026-05-08T06:33:27.289Z
+fetched: 2026-12-07T07:29:41.467Z
 -->
 
-[Components](/docs/components)Feedback
+Components(function(){let e=(e,t)=>{let n=async()=>{await(await e())()},r=typeof t.value==\`object\`?t.value:void 0,i={timeout:r==null?void 0:r.timeout};\`requestIdleCallback\`in window?window.requestIdleCallback(n,i):setTimeout(n,i.timeout||200)};(self.Astro||(self.Astro={})).idle=e,window.dispatchEvent(new Event(\`astro:idle\`))})();LLMS.txt
 
 # Skeleton
 
 콘텐츠가 로딩되는 동안 이후 나타날 요소의 윤곽을 미리 보여주어 로딩 시간을 짧게 느끼게 하는 UI 요소입니다.
 
-LLMs.txt
+Figma[React](/react/components/skeleton)[Lynx](/lynx/components/skeleton)iOSAndroid
 
-다른 도구로 열기
+![Skeleton cover image](/og/components/skeleton.webp)
 
-Figma
+## [Anatomy](#anatomy)Copy Anchor Link
 
-Done
-
-[
-
-React
-
-Done
-
-](/react/components/skeleton)
-
-iOS
-
-Done
-
-Android
-
-Done
-
-## [Anatomy](#anatomy)
-
-![Skeleton의 Anatomy 이미지. Background와 Corner Radius로 구성됩니다.](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/a4195ffe-dbcc-448c-a55d-38f2c94ff4fd)
+![Skeleton의 Anatomy 이미지. Background와 Corner Radius로 구성됩니다.](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/c6c5eaef-5e72-42e3-9f8b-c7d72dd0e97b)
 
 Skeleton은 background, Corner radius로 구성되며 로딩 시작 시 shimmer animation이 나타납니다.
 
-## [Properties](#properties)
+## [Properties](#properties)Copy Anchor Link
 
-### [Size](#size)
+### [Size](#size)Copy Anchor Link
 
-![Skeleton의 Size - Width와 Height를 자유롭게 조절할 수 있습니다.](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/74dc9516-f083-4822-af73-932be9df51e0)
+![Skeleton의 Size - Width와 Height를 자유롭게 조절할 수 있습니다.](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/5128e0d0-1acb-49d5-9d96-d36a40e8404d)
 
 Skeleton의 너비(Width)와 높이(Height)는 자유롭게 조절할 수 있습니다.
 
 표시될 실제 콘텐츠의 크기를 반영해 조절합니다.
 
-### [Radius](#radius)
+### [Radius](#radius)Copy Anchor Link
 
-![Skeleton의 Radius Property - 0, 8, 16, 9999](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/dfff4cd2-9344-4652-bc06-3259af569ff3)
+![Skeleton의 Radius Property - 0, 8, 16, 9999](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/3d3f9f0c-c27b-4c34-8398-d6826e64fe94)
 
 Skeleton의 Radius 값은 표현하려는 콘텐츠의 형태에 따라 0, 8, 16, 9999를 사용합니다.
 
@@ -68,19 +48,19 @@ Radius
 
 16
 
-**[Avatar](/docs/components/avatar) (원형)**
+**[Avatar](/components/avatar) (원형)**
 
 9999
 
-### [Tone](#tone)
+### [Tone](#tone)Copy Anchor Link
 
-![Skeleton의 Tone Property - Neutral, Magic](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/52606cfe-bac4-428e-b968-af8521f4e896)
+![Skeleton의 Tone Property - Neutral, Magic](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/1360cdc1-3ffd-4a94-9058-affbd830f4db)
 
-일반 콘텐츠는 **neutral**, AI 활용 콘텐츠는 **magic** 스타일을 사용합니다.
+일반 콘텐츠는 neutral, AI 활용 콘텐츠는 magic 스타일을 사용합니다.
 
-### [Animation](#animation)
+### [Animation](#animation)Copy Anchor Link
 
-![Skeleton의 Animation - Shimmer 애니메이션](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/0dd1d973-2181-404f-ab07-551ce9a9f99d)
+![Skeleton의 Animation - Shimmer 애니메이션](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/ec03a027-2f67-4aaa-94c5-cddcfeeb76a3)
 
 Skeleton은 로딩 중임을 나타내기 위해 시머(Shimmer) 애니메이션을 기본으로 제공합니다.
 
@@ -92,17 +72,21 @@ SEED React Skeleton을 통해 Skeleton의 Shimmer 애니메이션을 확인합�
 
 
 
+
+
+
+
 ](/react/components/skeleton)
 
-## [Guidelines](#guidelines)
+## [Guidelines](#guidelines)Copy Anchor Link
 
-### [Skeleton의 사용](#skeleton의-사용)
+### [Skeleton의 사용](#skeleton의-사용)Copy Anchor Link
 
-![Skeleton 사용 예시 - 검색 화면에서의 활용](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/c69c1d52-e3c2-42af-bd5e-191caa441f73)
+![Skeleton 사용 예시 - 검색 화면에서의 활용](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/d04e424f-f0a2-459f-8840-896c9a36ba7a)
 
-![Skeleton 사용 예시 - 게시글 상세 화면에서의 활용](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/3d8b5ea2-db47-4c53-b21a-dd1007b8ed9e)
+![Skeleton 사용 예시 - 게시글 상세 화면에서의 활용](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/84c80a00-648f-4efe-96d1-b5617bb48dd5)
 
-![Skeleton과 Progress Circle을 함께 사용하여 로딩 상태를 나타낸 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/154033e3-4513-45a1-b392-e1d56e35e668)
+![Skeleton과 Progress Circle을 함께 사용하여 로딩 상태를 나타낸 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/154e7ad3-58bd-4b83-9a29-6a473f12760f)
 
 Don’t
 
@@ -112,11 +96,11 @@ Skeleton은 주로 목록이나 카드 뷰, 리스트 뷰 등 반복되는 데�
 
 **Skeleton을 언제 사용해야 하는지에 대한 자세한 기준은 로딩 가이드를 참고해 주세요.**
 
-### [상황에 맞는 Tone 사용하기](#상황에-맞는-tone-사용하기)
+### [상황에 맞는 Tone 사용하기](#상황에-맞는-tone-사용하기)Copy Anchor Link
 
-![Tone 사용 예시 - Neutral](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/24d37ce9-3312-4b28-b4a9-b7af5a0530c1)
+![Tone 사용 예시 - Neutral](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/5d8f808f-7604-4d5c-a9a1-69c32cfd2ea6)
 
-![Tone 사용 예시 - Magic](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/e71b4e96-bd19-4dcd-8ddb-433f9e330884)
+![Tone 사용 예시 - Magic](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/8776ef25-d3c6-4796-825e-6ee40b122495)
 
 데이터 종류에 따라 Skeleton이 다른 색상으로 표시됩니다. 맥락에 알맞은 Tone을 선택하여 사용해주세요.
 
@@ -134,15 +118,15 @@ Tone
 
 **AI 로딩에 대한 자세한 내용은 AI UI 가이드를 참고해 주세요.**
 
-### [Skeleton vs. Progress Circle](#skeleton-vs-progress-circle)
+### [Skeleton vs. Progress Circle](#skeleton-vs-progress-circle)Copy Anchor Link
 
-![로딩 상태를 나타내기 위해 Skeleton을 사용한 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/8d15d6fd-518e-4f49-a118-fd6eb2e9a2e6)
+![로딩 상태를 나타내기 위해 Skeleton을 사용한 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/52625821-8097-4372-a12a-3cc53e2b663a)
 
-![로딩 상태를 나타내기 위해 Progress Circle을 사용한 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/fa2707ef-e54d-4205-ae9c-70208c511a33)
+![로딩 상태를 나타내기 위해 Progress Circle을 사용한 예시](https://figma-alpha-api.s3.us-west-2.amazonaws.com/images/0eefe04a-3ac9-4323-bbe5-523eb3f31b58)
 
-Skeleton과 [Progress Circle](/docs/components/progress-circle)은 콘텐츠 로딩 상태를 보여준다는 공통점 때문에 자주 혼동될 수 있습니다.
+Skeleton과 [Progress Circle](/components/progress-circle)은 콘텐츠 로딩 상태를 보여준다는 공통점 때문에 자주 혼동될 수 있습니다.
 
-Skeleton은 무엇이 로딩될지 콘텐츠의 구조를 보여주는 반면, [Progress Circle](/docs/components/progress-circle)은 '지금 로딩 중'이라는 상태 자체를 알려준다는 점에서 핵심적인 차이가 있습니다.
+Skeleton은 무엇이 로딩될지 콘텐츠의 구조를 보여주는 반면, [Progress Circle](/components/progress-circle)은 '지금 로딩 중'이라는 상태 자체를 알려준다는 점에서 핵심적인 차이가 있습니다.
 
 **Skeleton**
 
@@ -178,7 +162,7 @@ Skeleton은 무엇이 로딩될지 콘텐츠의 구조를 보여주는 반면, [
 
 지속적인 회전 애니메이션이 나타남
 
-## [Specification](#specification)
+## [Specification](#specification)Copy Anchor Link
 
 ### base
 
@@ -200,7 +184,9 @@ duration
 
 timingFunction
 
-[$timing-function.easing](/docs/foundation/design-token/%24timing-function.easing)
+[$timing-function.easing](/foundations/design-token/reference/%24timing-function.easing)
+
+cubic-bezier(0.35, 0, 0.35, 1)
 
 ### radius=0
 
@@ -280,7 +266,9 @@ root
 
 cornerRadius
 
-[$radius.full](/docs/foundation/design-token/%24radius.full)
+[$radius.full](/foundations/design-token/reference/%24radius.full)
+
+9999px
 
 ### tone=neutral
 
@@ -300,15 +288,19 @@ root
 
 color
 
-[$color.palette.gray-200](/docs/foundation/design-token/%24color.palette.gray-200)
+[$color.palette.gray-200](/foundations/design-token/reference/%24color.palette.gray-200)
+
+#f3f4f5
 
 shimmer
 
 gradient
 
-[$gradient.shimmer-neutral](/docs/foundation/design-token/%24gradient.shimmer-neutral)
+[$gradient.shimmer-neutral](/foundations/design-token/reference/%24gradient.shimmer-neutral)
 
 Skeleton shimmer
+
+#ffffff00 0%, #ffffffab 46%, #ffffffab 54%, #ffffff00 100%
 
 ### tone=magic
 
@@ -328,28 +320,20 @@ root
 
 color
 
-[$color.bg.magic-weak](/docs/foundation/design-token/%24color.bg.magic-weak)
+[$color.bg.magic-weak](/foundations/design-token/reference/%24color.bg.magic-weak)
+
+#f9f2ee
 
 shimmer
 
 gradient
 
-[$gradient.shimmer-magic](/docs/foundation/design-token/%24gradient.shimmer-magic)
+[$gradient.shimmer-magic](/foundations/design-token/reference/%24gradient.shimmer-magic)
 
 Skeleton AI shimmer
 
-Last updated on
+#fff9f500 0%, #fff9f5cc 46%, #fff9f5cc 54%, #fff9f500 100%
 
-[
+Last updated on 2026. 8. 17.
 
-Result Section
-
-데이터 로딩 결과, 사용자의 액션 완료 여부 등 사용자에 액션에 대한 결과를 제공하는 템플릿입니다. 주로 전체 화면이나 특정 영역을 차지하여 다음 액션을 유도하거나 현재 상황을 안내하는 역할을 합니다.
-
-](/docs/components/result-section)[
-
-Snackbar
-
-화면 하단에 일시적으로 나타나 상태나 결과를 안내하는 컴포넌트입니다.
-
-](/docs/components/snackbar)
+[이전 문서Side Panel](/components/side-panel)[다음 문서Slider](/components/slider)
